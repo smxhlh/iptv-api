@@ -4,7 +4,6 @@
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
 https://gh-proxy.org/https://raw.githubusercontent.com/smxhlh/TV/refs/heads/main/iptv_all.txt
-https://elykia093.github.io/HA-CMCC-IPTV/index.m3u
 https://gh-proxy.org/https://raw.githubusercontent.com/smxhlh/TV/refs/heads/master/itvlist.txt
 https://gh-proxy.org/https://raw.githubusercontent.com/smxhlh/TV/refs/heads/master/iptv.txt
 https://gh-proxy.org/https://raw.githubusercontent.com/smxhlh/TV/refs/heads/master/jd.txt
